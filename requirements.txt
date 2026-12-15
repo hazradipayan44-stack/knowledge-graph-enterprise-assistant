@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-google-genai
+langchain-text-splitters
+neo4j
+python-dotenv
+pypdf
+pydantic
